@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar</title>
+</head>
+<body>
+
+  <h1 id="calendar"></h1>
+
+  <script>
+    function showCalendar() {
+      const now = new Date();
+      const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+      const months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+      
+      const day = days[now.getDay()];
+      const date = now.getDate();
+      const month = months[now.getMonth()];
+      const year = now.getFullYear();
+      
+      document.getElementById("calendar").textContent = day + ", " + date + " " + month + " " + year;
+    }
+    
+    showCalendar();
+  </script>
+
+</body>
+</html>
+
